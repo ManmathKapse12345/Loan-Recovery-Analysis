@@ -1,0 +1,11 @@
+pandas
+psycopg2-binary
+python-dotenv
+scikit-learn
+matplotlib
+joblib
+sqlalchemy
+streamlit
+plotly
+fastapi
+uvicorn
